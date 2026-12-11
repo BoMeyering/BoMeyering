@@ -4,12 +4,12 @@
 
 ![header](https://capsule-render.vercel.app/api?type=blur&color=ebcb8b&height=300&section=header&text=welcome&fontSize=90&fontColor=EBF4FF&fontAlignY=80&fontAlign=25)
 
-I'm Bo Meyering - a data scientist and developer working in plant breeding and basic plant sciences. I have experience in deep learning, statistical modeling, meta-analysis, machine learning, with a special focus on computer vision modeling. I love turning images into actionable insights through deep learning and morphological measurements.
+I'm Bo Meyering - a data scientist and developer working in plant breeding and basic plant sciences. I have experience in deep learning, statistical modeling, meta-analysis, machine learning, with a special focus on computer vision modeling. I love turning images into actionable insights through deep learning and morphological measurements. Currently, I serve as the Director of Computer Vision at InFlightAI. Additionally, I am also the founder of Oxbow Solutions, a computer vision consulting company helping academic plant breeding labs find CV based solutions to tough plant phenotyping challenges.
 
 ```yaml
 name: Bo Meyering
 current_job: Computer Vision Engineer
-current_workplace: Levatas
+current_workplace: InFlightAI
 education:
   - georgia_institute_of_technology:
       degree: Ms Analytics
@@ -20,9 +20,12 @@ education:
       year: 2012
       gpa: 3.975
 experience:
-  - InFlightAI:
+  - inflightai:
+      position: Director of Computer Vision
+      dates: September 2026 - Present
+  - inflightai:
       position: Senior Computer Vision Engineer
-      dates: April 2026 - Present
+      dates: April 2026 - August 2026
   - the_land_institute:
       position: Applications Developer
       dates: May 2022 - March 2026
@@ -36,6 +39,7 @@ experience:
 
 ## Links to my stuff
 - [Personal Website](https://bomeyering.me)
+- [Oxbow Solutions](https://oxbowsolutions.ai)
 - [GitHub Repos](https://github.com/BoMeyering?tab=repositories)
 - [GitHub Gists](https://gist.github.com/BoMeyering)
 
